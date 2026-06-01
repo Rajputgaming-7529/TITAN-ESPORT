@@ -1,0 +1,6 @@
+{
+  "name": "Titan Esport",
+  "description": "Official lineup and upcoming tournaments for TITAN ESPORT",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
